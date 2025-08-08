@@ -1,0 +1,366 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('Assets/fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Assets/fonts/Poppins/Poppins-Bold.ttf') format('truetype');
+    font-weight: bold;
+}
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1e1e2f;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #00bcd4;
+}
+
+.footer {
+    background-color: #1e1e2f;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-socials a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #00bcd4;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.hero {
+    background: linear-gradient(rgba(30,30,47,0.8), rgba(30,30,47,0.8)),
+                url('Assets/images/banner.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero-buttons .btn {
+    text-decoration: none;
+    padding: 10px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    font-weight: 500;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #00bcd4;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #0196a6;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #00bcd4;
+    border: 2px solid #00bcd4;
+}
+
+.secondary-btn:hover {
+    background-color: #00bcd4;
+    color: white;
+}
+
+.company-intro {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.company-intro h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.services {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.services h2 {
+    font-size: 2rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.services-intro {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: #f8f8f8;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card i {
+    font-size: 2.5rem;
+    color: #00bcd4;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.service-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+.courses {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+.courses h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+.courses-intro {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.course-card {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  width: 260px;
+  transition: 0.3s ease;
+}
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+.course-card i {
+  font-size: 2.5rem;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+.course-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+.course-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.about-banner {
+  background: url('Assets/images/about-banner.jpg') center/cover no-repeat;
+  padding: 80px 20px;
+  color: white;
+  text-align: center;
+}
+.about-banner h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+.about-banner p {
+  font-size: 1.2rem;
+}
+.about-content {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+.about-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+.about-content p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.05rem;
+  color: #555;
+}
+.mission-vision {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 50px 20px;
+  justify-content: center;
+}
+.mv-card {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+.mv-card:hover {
+  transform: translateY(-5px);
+}
+.mv-card i {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+.achievements {
+  padding: 50px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+.achievement-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.achievement-card {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.achievement-card i {
+  font-size: 2rem;
+  color: #28a745;
+  margin-bottom: 10px;
+}
+.achievements h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+@media screen and (max-width: 1024px) {
+    .navbar ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .services-container, .courses-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+    }
+    .navbar ul li {
+        width: 100%;
+        text-align: left;
+    }
+    .services-container, .courses-container {
+        grid-template-columns: 1fr;
+    }
+    .card {
+        margin: 10px auto;
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h1, h2 {
+        font-size: 1.5rem;
+    }
+    p {
+        font-size: 0.9rem;
+    }
+}
