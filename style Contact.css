@@ -1,0 +1,274 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('Assets/fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Assets/fonts/Poppins/Poppins-Bold.ttf') format('truetype');
+    font-weight: bold;
+}
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color:  #4A90E2;
+}
+
+.logo img {
+    height: 80px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+  gap: 10px; 
+  text-decoration: none;
+}
+
+.brand-name {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  line-height: 1; 
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #00bcd4;
+}
+
+.footer {
+    background-color: #4A90E2;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-contact {
+    display: flex;
+    justify-content: center; 
+    gap: 30px;          
+    margin-top: 20px;
+    flex-wrap: wrap;        
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    margin: 0; 
+    font-size: 16px;
+    color: #fff;
+}
+
+
+.footer-contact i {
+    align-items: center;
+  font-size: 18px;
+  color: #ccc;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-contact p:hover i {
+  color: #00aced; 
+  transform: scale(1.2);
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-bottom {
+  font-size: 12px;
+  margin-top: 20px;
+  opacity: 0.7;
+}
+
+.footer-container, .footer-bottom {
+  animation: fadeIn 1s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.footer-logo img {
+  height: 100px;
+  margin-bottom: -5px;
+}
+.footer-logo h2 {
+  font-size: 25px;
+  line-height: 1;
+  margin-top: -5px;
+}
+
+.footer-socials a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #00bcd4;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+.contact-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.contact-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+}
+
+.btn {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #357ab8;
+}
+
+.contact-details {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.contact-details h2 {
+  margin-bottom: 10px;
+}
+
+.contact-details p {
+  margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+  .contact-form {
+    padding: 15px;
+  }
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #4A90E2;
+    padding: 15px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+}
+.nav-links li a.active {
+  color: #ffcc00;
+  font-weight: bold;
+}
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none; 
+  }
+
+  .nav-links {
+    display: flex !important;   
+    flex-direction: row;
+    background: none;
+    width: auto;
+    padding: 0;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
